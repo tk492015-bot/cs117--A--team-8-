@@ -2,9 +2,12 @@
 
 Format: one line per meeting, with date | who attended | what was decided
 
-- 2025-10-25 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: team formed and roles agreed
-- 2025-11-15 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: topic chosen as SmartCampus NUST
-- 2025-12-08 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: tasks allocated as listed in the team contributions table
+- 2026-10-25 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: team formed and roles agreed
+- 2026-11-15 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: topic chosen as SmartCampus NUST
+- 2026-12-08 | Attended: Muhammad Talha Saud Khan, Fahad Hasan, Muhammad Abdullah, Abdul Rafay, Fahad amir | Decided: tasks allocated as listed in the team contributions table below
+
+## Team contributions
+
 | Name | CMS ID | Contribution |
 | --- | --- | --- |
 | Muhammad Talha Saud Khan | 606424 | Problem statements, user roles, comparison with existing app, comparison with paper sheet or register, privacy note, Python notebook |
